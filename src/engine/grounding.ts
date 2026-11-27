@@ -1,5 +1,5 @@
-import { extractEntities, extractTokenBigrams, extractTokens } from './tokenizer';
-import { CitationEntry, GroundedSentence, GroundingStatus, ScoredChunk } from './types';
+import { extractEntities, extractTokenBigrams, extractTokens } from './tokenizer.js';
+import { CitationEntry, GroundedSentence, GroundingStatus, ScoredChunk } from './types.js';
 
 export interface SynthesisResult {
   answerSentences: GroundedSentence[];

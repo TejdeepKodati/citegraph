@@ -1,4 +1,4 @@
-import { SuggestionItem } from './types';
+import { SuggestionItem } from './types.js';
 
 interface TrieNode {
   children: Map<string, TrieNode>;

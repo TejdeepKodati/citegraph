@@ -1,4 +1,4 @@
-import { ApiRequest, ApiResponse, applyStandardHeaders, getDefaultEngine, sendError } from './_shared';
+import { ApiRequest, ApiResponse, applyStandardHeaders, getDefaultEngine, sendError } from './_shared.js';
 
 export default function handler(req: ApiRequest, res: ApiResponse): void {
   if (req.method === 'OPTIONS') {

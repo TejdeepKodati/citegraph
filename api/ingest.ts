@@ -1,11 +1,11 @@
-import { validateAndIngestDocument } from '../src/engine/index';
+import { validateAndIngestDocument } from '../src/engine/index.js';
 import {
   ApiRequest,
   ApiResponse,
   applyStandardHeaders,
   parseBodyObject,
   sendError
-} from './_shared';
+} from './_shared.js';
 
 export default function handler(req: ApiRequest, res: ApiResponse): void {
   if (req.method === 'OPTIONS') {

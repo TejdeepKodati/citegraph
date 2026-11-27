@@ -1,5 +1,5 @@
-import { extractTokens } from './tokenizer';
-import { DocumentChunk } from './types';
+import { extractTokens } from './tokenizer.js';
+import { DocumentChunk } from './types.js';
 
 export interface Posting {
   chunkIdx: number;

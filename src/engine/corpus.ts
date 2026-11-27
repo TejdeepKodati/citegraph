@@ -1,6 +1,6 @@
-import { splitIntoSentences } from './grounding';
-import { extractTokens } from './tokenizer';
-import { CorpusDocument, CorpusOverviewDocument, DocumentChunk, IngestRequest, IngestResponse } from './types';
+import { splitIntoSentences } from './grounding.js';
+import { extractTokens } from './tokenizer.js';
+import { CorpusDocument, CorpusOverviewDocument, DocumentChunk, IngestRequest, IngestResponse } from './types.js';
 
 export const MAX_DOC_CHARS = 24_000;
 export const MIN_DOC_CHARS = 40;

@@ -1,6 +1,6 @@
-import { MinHeap } from './bm25';
-import { extractCharNgrams, extractTokenBigrams, extractTokens } from './tokenizer';
-import { DocumentChunk } from './types';
+import { MinHeap } from './bm25.js';
+import { extractCharNgrams, extractTokenBigrams, extractTokens } from './tokenizer.js';
+import { DocumentChunk } from './types.js';
 
 export interface VectorHit {
   chunk: DocumentChunk;

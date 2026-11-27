@@ -1,10 +1,10 @@
-import { BM25Index } from './bm25';
-import { BUILTIN_DOCUMENTS, buildDocumentOverview, chunkDocument, validateAndIngestDocument } from './corpus';
-import { runBenchmarkEvaluation } from './evaluator';
-import { DEFAULT_RRF_K, fuseRankings } from './fusion';
-import { synthesizeGroundedAnswer, synthesizeGroundedAnswerWithOptionalLLM } from './grounding';
-import { extractPhrases, extractRawWords, extractTokens, isStopword } from './tokenizer';
-import { PrefixTrie } from './trie';
+import { BM25Index } from './bm25.js';
+import { BUILTIN_DOCUMENTS, buildDocumentOverview, chunkDocument, validateAndIngestDocument } from './corpus.js';
+import { runBenchmarkEvaluation } from './evaluator.js';
+import { DEFAULT_RRF_K, fuseRankings } from './fusion.js';
+import { synthesizeGroundedAnswer, synthesizeGroundedAnswerWithOptionalLLM } from './grounding.js';
+import { extractPhrases, extractRawWords, extractTokens, isStopword } from './tokenizer.js';
+import { PrefixTrie } from './trie.js';
 import {
   CorpusDocument,
   CorpusOverviewDocument,
@@ -16,18 +16,18 @@ import {
   IngestResponse,
   QueryResponse,
   SuggestionItem
-} from './types';
-import { VectorIndex } from './vector';
+} from './types.js';
+import { VectorIndex } from './vector.js';
 
-export * from './types';
-export * from './tokenizer';
-export * from './trie';
-export * from './bm25';
-export * from './vector';
-export * from './fusion';
-export * from './grounding';
-export * from './corpus';
-export * from './evaluator';
+export * from './types.js';
+export * from './tokenizer.js';
+export * from './trie.js';
+export * from './bm25.js';
+export * from './vector.js';
+export * from './fusion.js';
+export * from './grounding.js';
+export * from './corpus.js';
+export * from './evaluator.js';
 
 export const SAMPLE_ENGINEERING_QUERIES: string[] = [
   'How does Raft prevent split votes during leader election?',

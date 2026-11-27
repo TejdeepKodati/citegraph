@@ -1,7 +1,7 @@
-import { BM25Index } from './bm25';
-import { DEFAULT_RRF_K, fuseRankings } from './fusion';
-import { BenchmarkQuery, CorpusStats, EvaluationReport, PerQueryMetric, ScoredChunk, StrategyMetrics } from './types';
-import { VectorIndex } from './vector';
+import { BM25Index } from './bm25.js';
+import { DEFAULT_RRF_K, fuseRankings } from './fusion.js';
+import { BenchmarkQuery, CorpusStats, EvaluationReport, PerQueryMetric, ScoredChunk, StrategyMetrics } from './types.js';
+import { VectorIndex } from './vector.js';
 
 /**
  * 12 realistic systems-engineering evaluation queries with graded ground-truth chunk relevance (2 = primary, 1 = supporting).

@@ -7,7 +7,7 @@ import {
   RetrievalEngine,
   createEngineWithCustomDocs,
   sanitizeDocumentInput
-} from '../src/engine/index';
+} from '../src/engine/index.js';
 
 export const MAX_QUERY_LENGTH = 500;
 export const MAX_CUSTOM_DOCS_PER_REQUEST = 12;

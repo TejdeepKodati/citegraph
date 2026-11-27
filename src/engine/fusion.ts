@@ -1,6 +1,6 @@
-import { BM25Hit, MinHeap } from './bm25';
-import { ScoredChunk } from './types';
-import { VectorHit } from './vector';
+import { BM25Hit, MinHeap } from './bm25.js';
+import { ScoredChunk } from './types.js';
+import { VectorHit } from './vector.js';
 
 export const DEFAULT_RRF_K = 60;
 

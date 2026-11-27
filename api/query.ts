@@ -7,7 +7,7 @@ import {
   resolveEngine,
   sanitizeQueryInput,
   sendError
-} from './_shared';
+} from './_shared.js';
 
 export default async function handler(req: ApiRequest, res: ApiResponse): Promise<void> {
   if (req.method === 'OPTIONS') {
