@@ -1,0 +1,13 @@
+# Dependencies & builds
+node_modules/
+dist/
+
+# Vercel & local env
+.vercel
+.env
+.env.*
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
